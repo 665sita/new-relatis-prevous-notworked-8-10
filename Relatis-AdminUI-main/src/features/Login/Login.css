@@ -1,0 +1,145 @@
+.login,
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.title {
+  color: #323338;
+  font-weight: 500;
+  font-size: 32px;
+}
+
+.email-input,
+.password input {
+  padding: 15px 20px;
+  color: #757575;
+  background-color: #f2f2f2;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  outline: none;
+}
+
+.password input {
+  width: 100%;
+}
+
+.password {
+  position: relative;
+}
+
+#togglePassword {
+  position: absolute;
+  top: 35%;
+  right: 3%;
+  cursor: pointer;
+}
+
+.options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.forgot-password-text {
+  font-size: 14px;
+  font-weight: 400;
+  color: #636363;
+  text-decoration: underline;
+}
+
+.forgot-password-text:hover {
+  text-decoration: none;
+}
+
+.remember-me-text {
+  display: flex;
+  align-items: flex-start;
+  column-gap: 8px;
+  font-size: 14px;
+  color: #31312f;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+#remember-me {
+  display: none;
+}
+
+.remember-me-checkbox {
+  display: inline-block;
+  border: 1px solid #9e9e9e;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  cursor: pointer;
+  background-color: #ffffff;
+
+  position: relative;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.remember-me-checkbox::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 2px;
+  width: 3px;
+  height: 6px;
+  border: solid transparent;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+}
+
+#remember-me:checked + .remember-me-checkbox {
+  background-color: #2cae70;
+  border-color: #2cae70;
+}
+
+#remember-me:checked + .remember-me-checkbox::after {
+  opacity: 1;
+  border-color: #f2f2f2;
+}
+
+.login-btn {
+  color: #ffffff;
+  padding: 15px 20px;
+  background-color: #2cae70;
+  border: none;
+  font-size: 14px;
+  font-weight: 400;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.terms {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.terms p {
+  font-size: 12px;
+  font-weight: 400;
+  color: #636363;
+}
+
+.conditions {
+  color: #0157b8;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.conditions:hover {
+  text-decoration: none;
+}
+
+.relatis-link {
+  color: #323338;
+  text-decoration: none;
+}

@@ -1,0 +1,28 @@
+.reset-complete {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.title {
+  color: #323338;
+  font-weight: 500;
+  font-size: 32px;
+}
+
+.info {
+  font-size: 16px;
+  font-weight: 500;
+  color: #323338;
+}
+
+.back-to-login {
+  color: #f2f2f2;
+  padding: 15px 20px;
+  background-color: #2cae70;
+  border: none;
+  font-size: 14px;
+  font-weight: 400;
+  border-radius: 8px;
+  cursor: pointer;
+}

@@ -1,0 +1,20 @@
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+  height: 100%;
+}
+
+.main-content > .sidebar {
+  width: 18%;
+}
+
+.page-content {
+  width: 82%;
+  overflow-y: auto;
+}

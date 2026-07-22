@@ -1,0 +1,68 @@
+/* src/layouts/AuthLayout.css */
+.auth-layout {
+  min-height: 100vh;
+  display: flex;
+}
+
+.left,
+.right {
+  width: 50%;
+}
+
+.left {
+ 
+  padding: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.left-container {
+  width: 567px;
+}
+
+.logo {
+  width: 250px;
+  height: 75px;
+  margin-bottom: 65px;
+}
+
+.relatis-title {
+  margin-bottom: 22px;
+
+  color: #323338;
+
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 111%; /* 39.96px */
+  text-transform: capitalize;
+}
+
+.relatis-sub-title {
+  color: #636363;
+  font-family: "Roboto";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 119%; /* 28.56px */
+  letter-spacing: 0.24px;
+  text-transform: capitalize;
+}
+
+.right {
+  padding: 0 110px 0 120px;
+  align-content: center;
+  background-color: #0157b8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-container {
+  background-color: #ffffff;
+  padding: 50px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px 0 #0c0c0d1a;
+  width: 100%;
+  max-width: 500px;
+}

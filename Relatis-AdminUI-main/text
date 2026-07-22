@@ -1,0 +1,114 @@
+import { Link } from "react-router-dom";
+import "./SubscriptionForm.css";
+
+const SubscriptionForm = () => {
+  const token = localStorage.getItem("authToken");
+
+  // Edit Functionality
+
+  return (
+    <main className="add-subscription">
+      <h3 className="add-subscription-title">Add Subscription</h3>
+      <form onSubmit={(e) => e.preventDefault()}>
+        <div className="add-subscription-form">
+          <div className="form-group">
+            <label htmlFor="organizationName">Organization Name *</label>
+            <input
+              id="organizationName"
+              type="text"
+              placeholder="Enter Organization Name"
+              required
+            />
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="email">Email *</label>
+            <input
+              id="email"
+              type="email"
+              placeholder="Enter Your Email"
+              required
+            />
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="contactPerson">Contact Person *</label>
+            <input
+              id="contactPerson"
+              type="text"
+              placeholder="Enter Contact Person"
+              required
+            />
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="contactNumber">Contact Number *</label>
+            <input
+              id="contactNumber"
+              type="number"
+              placeholder="Enter Your Contact Number"
+              required
+            />
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="address">Address *</label>
+            <input
+              id="address"
+              type="text"
+              placeholder="Enter Your Address"
+              required
+            />
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="licenseTerm">License Term *</label>
+            <select id="licenseTerm" required>
+              <option value="" disabled selected>
+                License Term
+              </option>
+              <option value="1">1 Year</option>
+              <option value="2">2 Years</option>
+              <option value="3">3 Years</option>
+            </select>
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="licenseExpiry">License Expiry *</label>
+            <input
+              id="licenseExpiry"
+              type="date"
+              placeholder="License Expiry"
+              required
+            />
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="subscriptionStartDate">
+              Subscription Start Date *
+            </label>
+            <input
+              id="subscriptionStartDate"
+              type="date"
+              placeholder="Subscription Start Date"
+              required
+            />
+          </div>
+        </div>
+        <div className="cancel-save-btn">
+          <Link to="/dashboard">
+            <button type="button" className="cancel-btn">
+              Cancel
+            </button>
+          </Link>
+
+          <button type="submit" className="save-btn">
+            Save
+          </button>
+        </div>
+      </form>
+    </main>
+  );
+};
+
+export default SubscriptionForm;
